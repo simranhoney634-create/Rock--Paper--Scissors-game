@@ -4,9 +4,10 @@
 }
 body{
     background-color: #FFC900;
-
+    display:flex;
+    flex-direction: column;
+    gap:100px;
 }
-
 .heading{
     height:100px;
     font-size: 30px;
@@ -22,19 +23,14 @@ body{
     display:flex;
     align-items: center;
     justify-content: center;
-    gap:50px;
-    
+    gap:120px;
 }
 .rock {
     background-image:url("/rock.png");
     background-size: 170px 170px;
-    
     height:170px;
     width:170px;
-    border-radius: 50%;
-   
-    
-    
+    border-radius: 50%;  
 }
 .paper{
     background-image:url("/paper.png");
@@ -42,9 +38,7 @@ body{
     object-fit: cover;
     height:170px;
     width:170px;
-    border-radius: 50%;
-    
-    
+    border-radius: 50%;  
 }
 .scissors{
     background-image:url("/scissors.png");
@@ -52,8 +46,7 @@ body{
     object-fit: cover;
     height:170px;
     width:170px;
-    border-radius: 50%;
-    
+    border-radius: 50%;  
 }
 .scoreboard{
     display:flex;
@@ -62,13 +55,12 @@ body{
     gap:80px;
     font-size: 30px;
     font-weight: 300;
-
+    margin-top: 50px;
 }
 .score{
     font-size: 50px;
 }
 .footer{
-    
     display:flex;
     align-items: center;
     justify-content: center;
@@ -95,10 +87,8 @@ body{
     display:flex;
     align-items: center;
     justify-content: center;
-
 }
 .box:hover{
     border:5px solid black;
     cursor:pointer;
-
 }
